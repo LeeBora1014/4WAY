@@ -1,0 +1,7 @@
+ultralytics==8.3.100
+opencv-python==4.8.0.76
+numpy==1.23.0
+streamlit
+pandas
+plotly
+schedule
